@@ -3,7 +3,7 @@ import asifAbir from "../assets/images/Asif-Abir2.jpg";
 const About = () => {
     return (
         <div className="container mx-auto px-5 md:px-0 py-8 md:py-12">
-                    <h1 className="text-4xl md:text-5xl font-bold mb-8 text-gray-900 text-center">About Me</h1>
+                    <h1 className="text-4xl md:text-5xl font-bold mb-8 text-green-900 text-center">About Me</h1>
             <div className="flex flex-col md:flex-row items-start md:items-center gap-8">
 
                 <div className="flex-shrink-0">
