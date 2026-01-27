@@ -6,7 +6,7 @@ const About = () => {
                     <h1 className="text-4xl md:text-5xl font-bold mb-8 text-green-900 text-center">About Me</h1>
             <div className="flex flex-col md:flex-row items-start md:items-center gap-8">
 
-                <div className="flex-shrink-0">
+                <div className="shrink-0">
                     <img
                         src={asifAbir}
                         alt="Asif Abir"
@@ -14,7 +14,7 @@ const About = () => {
                     />
                 </div>
 
-                <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-8 shadow-md">
+                <div className="bg-linear-to-r from-blue-50 to-indigo-50 rounded-lg p-8 shadow-md">
                     <h2 className="text-2xl font-semibold text-gray-800 mb-4">Full-Stack & MERN Developer</h2>
 
                     <p className="text-gray-700 leading-relaxed mb-6 text-lg">
